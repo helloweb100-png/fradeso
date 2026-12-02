@@ -718,6 +718,24 @@ const WHATSAPP_NUMERO = "529676740148";
     if (b0) b0.setAttribute('aria-expanded', 'true');
   }
 
+  /* ---------------- Proyectos: ver todos / ver menos ---------------- */
+  const proyList = $('#proyList');
+  const proyMore = $('#proyMore');
+  if (proyList && proyMore) {
+    const proyLbl = $('span', proyMore);
+    const proyTotal = proyList.children.length;
+    proyMore.addEventListener('click', () => {
+      const open = !proyList.classList.contains('is-open');
+      proyList.classList.toggle('is-open', open);
+      proyMore.setAttribute('aria-expanded', String(open));
+      if (proyLbl) proyLbl.textContent = open ? 'Ver menos proyectos' : 'Ver los ' + proyTotal + ' proyectos';
+      if (!open) {
+        const sec = $('#proyectos');
+        if (sec) sec.scrollIntoView({ block: 'start', behavior: RM ? 'auto' : 'smooth' });
+      }
+    });
+  }
+
   /* ---------------- Formulario → WhatsApp ---------------- */
   const form = $('#form');
   if (form) {

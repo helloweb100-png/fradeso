@@ -39,8 +39,9 @@
   "description": "Asociación civil sin fines de lucro con enfoque de desarrollo humano colectivo en Chiapas, Tabasco y Ciudad de México.",
   "logo": "assets/logo.png",
   "image": "assets/emblema.png",
-  "telephone": "+52 967 674 0148",
-  "email": "fradesac@yahoo.com.mx",
+  "foundingDate": "2010",
+  "telephone": ["+52 55 6530 0465", "+52 967 674 0148"],
+  "email": "fradeso.ac@gmail.com",
   "address": {
     "@type": "PostalAddress",
     "streetAddress": "Av. Hacienda 8, Colonia 14 de Septiembre",
@@ -62,7 +63,7 @@
     {"@type": "Question", "name": "¿Dónde trabajan?", "acceptedAnswer": {"@type": "Answer", "text": "Tenemos presencia en Chiapas y Tabasco, con sedes en San Cristóbal de Las Casas, Ixtapa, Jonuta y Ciudad de México."} },
     {"@type": "Question", "name": "¿Cómo puedo apoyar?", "acceptedAnswer": {"@type": "Answer", "text": "Puedes aportar tu cambio en el programa Cambio x Cambio de OXXO, preguntarnos cómo sumarte con donativos al proyecto de conservación del medio ambiente en Chiapas, o ser aliado de FRADESO. Escríbenos por WhatsApp y te contamos."} },
     {"@type": "Question", "name": "¿Qué es «Sembramos Futuro»?", "acceptedAnswer": {"@type": "Answer", "text": "Es nuestra jornada de reforestaciones comunitarias con niñas, niños y familias, de la mano de FRADI, El Árbol de FRADESO."} },
-    {"@type": "Question", "name": "¿Cuál es su lema?", "acceptedAnswer": {"@type": "Answer", "text": "«La paz es el camino, el respeto es la base.»"} }
+    {"@type": "Question", "name": "¿Cuál es su lema?", "acceptedAnswer": {"@type": "Answer", "text": "«La paz es el camino, el respeto es la base.» Y también: «La unión hace la fuerza, la fraternidad hace el cambio.»"} }
   ]
 }
 </script>
@@ -84,6 +85,8 @@
     <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m4 8 8 6 8-6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
     <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><circle cx="12" cy="9.5" r="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
     <symbol id="i-up" viewBox="0 0 24 24"><path d="M12 19V5M6 11l6-6 6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-doc" viewBox="0 0 24 24"><path d="M6 3h8l4 4v14H6Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M14 3v4h4M9 12h6M9 16h6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-web" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3 12h18M12 3c3.2 3 3.2 15 0 18M12 3c-3.2 3-3.2 15 0 18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
     <symbol id="i-fb" viewBox="0 0 24 24"><path fill="currentColor" d="M13.5 21v-7.6h2.6l.4-3h-3V8.5c0-.9.3-1.5 1.5-1.5h1.6V4.3c-.3 0-1.2-.1-2.3-.1-2.3 0-3.8 1.4-3.8 3.9v2.3H8v3h2.5V21h3Z"/></symbol>
   </defs>
 </svg>
@@ -120,7 +123,10 @@
     <nav class="nav" aria-label="Principal">
       <a href="#nosotros">Nosotros</a>
       <a href="#programas">Programas</a>
+      <a class="nv-x" href="#proyectos">Proyectos</a>
       <a href="#presencia">Presencia</a>
+      <a class="nv-x" href="#transparencia">Transparencia</a>
+      <a class="nv-x" href="#historias">Historias</a>
       <a href="#sumate">Cómo sumarte</a>
       <a href="#contacto">Contacto</a>
     </nav>
@@ -133,9 +139,12 @@
   <nav aria-label="Menú móvil">
     <a href="#nosotros" style="--i:0">Nosotros</a>
     <a href="#programas" style="--i:1">Programas</a>
-    <a href="#presencia" style="--i:2">Presencia</a>
-    <a href="#sumate" style="--i:3">Cómo sumarte</a>
-    <a href="#contacto" style="--i:4">Contacto</a>
+    <a href="#proyectos" style="--i:2">Proyectos</a>
+    <a href="#presencia" style="--i:3">Presencia</a>
+    <a href="#transparencia" style="--i:4">Transparencia</a>
+    <a href="#historias" style="--i:5">Historias</a>
+    <a href="#sumate" style="--i:6">Cómo sumarte</a>
+    <a href="#contacto" style="--i:7">Contacto</a>
   </nav>
   <a class="btn btn-amber btn-lg" href="#contacto" data-wa="Hola FRADESO, quiero ayudar. ¿Cómo puedo sumarme?" data-wa-link><span>Quiero ayudar</span></a>
 </div>
@@ -145,8 +154,14 @@
   <a href="#nosotros" data-label="Nosotros"><i></i></a>
   <a href="#programas" data-label="Programas"><i></i></a>
   <a href="#sembramos" data-label="Sembramos Futuro"><i></i></a>
+  <a href="#areas" data-label="Qué hacemos"><i></i></a>
+  <a href="#proyectos" data-label="Proyectos"><i></i></a>
   <a href="#presencia" data-label="Presencia"><i></i></a>
+  <a href="#territorio" data-label="Comunidades y territorio"><i></i></a>
+  <a href="#transparencia" data-label="Transparencia"><i></i></a>
+  <a href="#historias" data-label="Noticias e historias"><i></i></a>
   <a href="#sumate" data-label="Cómo sumarte"><i></i></a>
+  <a href="#alianzas" data-label="Alianzas"><i></i></a>
   <a href="#preguntas" data-label="Preguntas"><i></i></a>
   <a href="#contacto" data-label="Contacto"><i></i></a>
 </nav>
@@ -186,10 +201,10 @@
         <span class="sr-only">FRADESO: </span><span aria-hidden="true" class="h1-vis"><span class="w"><span class="wi" style="--d:0">La</span></span> <span class="w"><span class="wi" style="--d:70"><em class="paz">paz<svg class="paz-line" viewBox="0 0 120 14" preserveAspectRatio="none" aria-hidden="true"><path class="pl-g" d="M2 9C30 2 70 2 118 7" pathLength="1"/><path class="pl-r" d="M6 12C40 6 80 6 112 11" pathLength="1"/></svg></em></span></span> <span class="w"><span class="wi" style="--d:140">es</span></span> <span class="w"><span class="wi" style="--d:210">el</span></span> <span class="w"><span class="wi" style="--d:280"><span class="grad">camino,</span></span></span> <span class="w"><span class="wi" style="--d:350">el</span></span> <span class="w"><span class="wi" style="--d:420">respeto</span></span> <span class="w"><span class="wi" style="--d:490">es</span></span> <span class="w"><span class="wi" style="--d:560">la</span></span> <span class="w"><span class="wi" style="--d:630"><u class="base">base.</u></span></span></span>
         <span class="sr-only">La paz es el camino, el respeto es la base.</span>
       </h1>
-      <p class="lead" data-in style="--d:.55">FRADESO — Fraternidad para el Desarrollo Social — camina con comunidades de Chiapas y Tabasco: alimentación digna, medio ambiente, derechos de los pueblos originarios y cultura de paz.</p>
+      <p class="lead" data-in style="--d:.55"><strong>Desarrollo social desde las comunidades.</strong> Fortalecemos capacidades, derechos y alternativas sostenibles junto con comunidades indígenas, mujeres, juventudes y familias rurales.</p>
       <div class="cta-row" data-in style="--d:.7">
-        <a class="btn btn-amber btn-lg magnet" href="#contacto" data-wa="Hola FRADESO, quiero sumarme. ¿Cómo puedo apoyar?" data-wa-link><span>Quiero sumarme</span><svg class="ic"><use href="#i-arrow"/></svg></a>
-        <a class="btn btn-ghost btn-lg" href="#programas"><span>Conocer nuestro trabajo</span><svg class="ic ic-down"><use href="#i-arrow"/></svg></a>
+        <a class="btn btn-amber btn-lg magnet" href="#contacto" data-wa="Hola FRADESO, me gustaría construir una alianza con ustedes. ¿Cómo podemos empezar?" data-wa-link><span>Construyamos una alianza</span><svg class="ic"><use href="#i-arrow"/></svg></a>
+        <a class="btn btn-ghost btn-lg" href="#proyectos"><span>Conoce nuestros proyectos</span><svg class="ic ic-down"><use href="#i-arrow"/></svg></a>
       </div>
       <p class="micro" data-in style="--d:.8">Te respondemos por WhatsApp. Sin compromiso.</p>
     </div>
@@ -217,6 +232,20 @@
   </div>
 </section>
 
+<!-- ========== IMPACTO: frase del cliente + indicadores institucionales ========== -->
+<section class="impacto" id="impacto" aria-labelledby="h-imp">
+  <div class="wrap">
+    <p class="eyebrow" data-reveal>Nuestro impacto</p>
+    <h2 id="h-imp" class="h2 frase" data-reveal data-delay="80">La <em>unión</em> hace la fuerza, la <em>fraternidad</em> hace el cambio</h2>
+    <ul class="ind-grid">
+      <li class="ind" data-reveal style="--c:var(--verde)"><b class="ind-n"><small>Desde</small> 2010</b><p class="ind-l">Trayectoria institucional</p></li>
+      <li class="ind" data-reveal data-delay="90" data-count="23" style="--c:var(--rojo)"><b class="ind-n"><span class="num">23</span> <small>proyectos</small></b><p class="ind-l">Administrados y ejecutados</p></li>
+      <li class="ind" data-reveal data-delay="180" data-count="9" style="--c:var(--ambar)"><b class="ind-n"><span class="num">9</span>+ <small>municipios</small></b><p class="ind-l">Experiencia territorial</p></li>
+      <li class="ind" data-reveal data-delay="270" style="--c:var(--verde-700)"><b class="ind-n ind-txt">Chiapas y Tabasco</b><p class="ind-l">Presencia operativa</p></li>
+    </ul>
+  </div>
+</section>
+
 <!-- ========== S2 MANIFIESTO ========== -->
 <section class="manifesto" id="nosotros" aria-labelledby="h-nos">
   <div class="mf-ribbons" aria-hidden="true">
@@ -233,6 +262,27 @@
         <img class="mf-emb" src="assets/emblema.png" alt="" width="64" height="64" loading="lazy" decoding="async">
         <p class="mf-motto">La paz es el camino, el respeto es la base.</p>
       </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== MISIÓN Y VISIÓN (texto del cliente, literal) ========== -->
+<section class="mision" id="mision" aria-labelledby="h-mis">
+  <div class="wrap mis-wrap">
+    <div class="mis-head">
+      <p class="eyebrow" data-reveal>Quiénes somos</p>
+      <h2 id="h-mis" class="h2" data-reveal data-delay="80">Nuestra <em>misión</em> y nuestra <em>visión</em></h2>
+      <p class="mis-lead" data-reveal data-delay="140">FRADESO es una Asociación Civil sin fines de lucro constituida en 2010, con experiencia en procesos sociales comunitarios y trabajo con pueblos indígenas.</p>
+    </div>
+    <div class="mis-cards">
+      <article class="mis-card" data-reveal style="--c:var(--verde)">
+        <h3>Misión</h3>
+        <p>Ayudar a generar habilidades y conocimientos que faciliten a las comunidades indígenas de México superar las causas estructurales de la pobreza, generando modelos de Desarrollo Humano Sustentable que al mismo tiempo fortalezcan sus propias culturas, integrando la equidad de género, el cuidado y protección al ambiente y la promoción y defensa de los derechos humanos.</p>
+      </article>
+      <article class="mis-card" data-reveal data-delay="120" style="--c:var(--rojo)">
+        <h3>Visión</h3>
+        <p>Llegar a ser una institución referente de autogestión y desarrollo para las comunidades indígenas con un modelo propio de intervención, reconocida por los tres órdenes de gobierno y por los diversos sectores de la sociedad mexicana.</p>
+      </article>
     </div>
   </div>
 </section>
@@ -371,6 +421,92 @@
   </div>
 </section>
 
+<!-- ========== QUÉ HACEMOS: 8 áreas (texto del cliente) ========== -->
+<section class="areas" id="areas" aria-labelledby="h-areas">
+  <div class="wrap">
+    <p class="eyebrow" data-reveal>Qué hacemos</p>
+    <h2 id="h-areas" class="h2 areas-h" data-reveal data-delay="80">Ocho <em>áreas</em> de trabajo</h2>
+    <div class="areas-grid">
+      <article class="area" data-reveal style="--c:var(--verde)">
+        <span class="area-n" aria-hidden="true">01</span>
+        <h3>Seguridad alimentaria y producción sustentable</h3>
+        <p>Producción, nutrición, autoconsumo, tecnologías apropiadas y fortalecimiento de familias rurales.</p>
+      </article>
+      <article class="area" data-reveal data-delay="70" style="--c:var(--rojo)">
+        <span class="area-n" aria-hidden="true">02</span>
+        <h3>Mujeres, género y participación</h3>
+        <p>Liderazgo, derechos, prevención de violencia, participación y autonomía de mujeres indígenas.</p>
+      </article>
+      <article class="area" data-reveal data-delay="140" style="--c:var(--ambar)">
+        <span class="area-n" aria-hidden="true">03</span>
+        <h3>Derechos humanos</h3>
+        <p>Formación de promotoras y promotores y fortalecimiento del ejercicio de derechos.</p>
+      </article>
+      <article class="area" data-reveal data-delay="210" style="--c:var(--verde)">
+        <span class="area-n" aria-hidden="true">04</span>
+        <h3>Medio ambiente y ecoturismo</h3>
+        <p>Educación ambiental, restauración, reforestación, tecnologías apropiadas y ecoturismo.</p>
+      </article>
+      <article class="area" data-reveal style="--c:var(--rojo)">
+        <span class="area-n" aria-hidden="true">05</span>
+        <h3>Salud comunitaria</h3>
+        <p>Prevención, información y acciones comunitarias con pertinencia cultural.</p>
+      </article>
+      <article class="area" data-reveal data-delay="70" style="--c:var(--ambar)">
+        <span class="area-n" aria-hidden="true">06</span>
+        <h3>Educación y fortalecimiento de capacidades</h3>
+        <p>Alfabetización, formación, gestión de proyectos y fortalecimiento organizativo.</p>
+      </article>
+      <article class="area" data-reveal data-delay="140" style="--c:var(--verde)">
+        <span class="area-n" aria-hidden="true">07</span>
+        <h3>Cultura indígena</h3>
+        <p>Preservación de memoria, conocimientos y patrimonio cultural tsotsil.</p>
+      </article>
+      <article class="area" data-reveal data-delay="210" style="--c:var(--rojo)">
+        <span class="area-n" aria-hidden="true">08</span>
+        <h3>Juventudes</h3>
+        <p>Participación, educación, derechos y fortalecimiento de capacidades de jóvenes.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ========== PROYECTOS: los 23 del Currículum Institucional 2026 (literal) ========== -->
+<section class="proy" id="proyectos" aria-labelledby="h-proy">
+  <div class="grain" aria-hidden="true"></div>
+  <div class="wrap proy-in">
+    <p class="eyebrow light" data-reveal>Proyectos</p>
+    <h2 id="h-proy" class="h2" data-reveal data-delay="80">Proyectos administrados y <em>ejecutados</em></h2>
+    <p class="proy-lead" data-reveal data-delay="140">El Currículum Institucional 2026 registra los siguientes 23 proyectos como administrados y ejecutados por FRADESO:</p>
+    <ol class="proy-list" id="proyList">
+      <li><span class="pn" aria-hidden="true">01</span><p>Instalación de invernaderos para producción de forrajes verdes hidropónicos.</p></li>
+      <li><span class="pn" aria-hidden="true">02</span><p>Fortalecimiento para la producción floricultural Bochojbo Alto.</p></li>
+      <li><span class="pn" aria-hidden="true">03</span><p>Taller de tejidos y bordados para mujeres indígenas.</p></li>
+      <li><span class="pn" aria-hidden="true">04</span><p>Preservando la memoria y sabiduría en nuestras comunidades indígenas tsotsiles, para el futuro cultural, social y económico.</p></li>
+      <li><span class="pn" aria-hidden="true">05</span><p>Fortalecimiento del liderazgo de la mujer en la prevención de desastres y violencia intrafamiliar.</p></li>
+      <li><span class="pn" aria-hidden="true">06</span><p>Fortalecimiento de promotoras/es para ejercicio de los derechos sexuales y reproductivos a una vida libre de violencia a la participación política de las mujeres indígenas.</p></li>
+      <li><span class="pn" aria-hidden="true">07</span><p>Formación estratégica para el fortalecimiento de las capacidades de los pueblos indígenas en la gestión y elaboración de proyectos.</p></li>
+      <li><span class="pn" aria-hidden="true">08</span><p>Fomentar e incrementar la efectividad de intervenciones preventivas, asistenciales y terapéuticas; difundir sobre el VIH/SIDA, enfermedades asociadas y su tratamiento en poblaciones de alto riesgo.</p></li>
+      <li><span class="pn" aria-hidden="true">09</span><p>Fortalecimiento de los derechos sexuales y equidad de género en los jóvenes en el medio rural indígena.</p></li>
+      <li><span class="pn" aria-hidden="true">10</span><p>Fortalecimiento de las capacidades locales para disminuir la violencia intrafamiliar en comunidades indígenas.</p></li>
+      <li><span class="pn" aria-hidden="true">11</span><p>Información para empoderar y disminuir los casos de muerte por cáncer de Mama en Mujeres Indígenas de Los Altos de Chiapas.</p></li>
+      <li><span class="pn" aria-hidden="true">12</span><p>Prevención de la expansión de la pandemia de COVID-19 en comunidades indígenas de los Altos de Chiapas, en el marco de los derechos humanos universales.</p></li>
+      <li><span class="pn" aria-hidden="true">13</span><p>1er Festival Cultural Ixtapa de la Sal.</p></li>
+      <li><span class="pn" aria-hidden="true">14</span><p>Mejorar un espacio, es mejorar la educación y la familia.</p></li>
+      <li><span class="pn" aria-hidden="true">15</span><p>Por una alimentación sana.</p></li>
+      <li><span class="pn" aria-hidden="true">16</span><p>Por una educación sana y limpia.</p></li>
+      <li><span class="pn" aria-hidden="true">17</span><p>Una mochila, una sonrisa.</p></li>
+      <li><span class="pn" aria-hidden="true">18</span><p>Planta un árbol es plantar vida.</p></li>
+      <li><span class="pn" aria-hidden="true">19</span><p>Escuela limpia, escuela sana (entrega de productos higiénicos).</p></li>
+      <li><span class="pn" aria-hidden="true">20</span><p>Listo para aprender (entrega de útiles escolares y materiales didácticos).</p></li>
+      <li><span class="pn" aria-hidden="true">21</span><p>Alimentación para el bienestar de las familias campesinas e indígenas.</p></li>
+      <li><span class="pn" aria-hidden="true">22</span><p>Mejoramiento del camino para reactivar el ecoturismo La Salina.</p></li>
+      <li><span class="pn" aria-hidden="true">23</span><p>NutriCampo (entrega de pollitos criollos a mujeres de tercera edad).</p></li>
+    </ol>
+    <button class="btn btn-ghost-light proy-more" id="proyMore" type="button" aria-expanded="false" aria-controls="proyList"><span>Ver los 23 proyectos</span></button>
+  </div>
+</section>
+
 <!-- ========== S6 PRESENCIA ========== -->
 <section class="pres" id="presencia" aria-labelledby="h-pres">
   <div class="wrap">
@@ -378,7 +514,7 @@
     <h2 id="h-pres" class="h2 pres-h" data-reveal data-delay="80">Una red que <em>camina</em> de Chiapas a Tabasco y a la CDMX</h2>
 
     <ul class="stats">
-      <li class="stat" data-reveal data-count="5" style="--f:.72"><svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="44" class="s-bg"/><circle cx="50" cy="50" r="44" class="s-fg" pathLength="100"/></svg><b class="num">0</b><span>líneas de trabajo</span></li>
+      <li class="stat" data-reveal data-count="8" style="--f:.72"><svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="44" class="s-bg"/><circle cx="50" cy="50" r="44" class="s-fg" pathLength="100"/></svg><b class="num">0</b><span>áreas de trabajo</span></li>
       <li class="stat" data-reveal data-delay="90" data-count="4" style="--f:.55"><svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="44" class="s-bg"/><circle cx="50" cy="50" r="44" class="s-fg" pathLength="100"/></svg><b class="num">0</b><span>sedes</span></li>
       <li class="stat" data-reveal data-delay="180" data-count="3" style="--f:.82"><svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="44" class="s-bg"/><circle cx="50" cy="50" r="44" class="s-fg" pathLength="100"/></svg><b class="num">0</b><span>entidades: Chiapas, Tabasco y Ciudad de México</span></li>
       <li class="stat" data-reveal data-delay="270" data-count="897" style="--f:.64"><svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="44" class="s-bg"/><circle cx="50" cy="50" r="44" class="s-fg" pathLength="100"/></svg><b class="num">0</b><span>seguidores en Facebook</span><small>al 1 de dic. de 2026</small></li>
@@ -471,6 +607,81 @@
   </div>
 </section>
 
+<!-- ========== COMUNIDADES Y TERRITORIO ========== -->
+<section class="terr" id="territorio" aria-labelledby="h-terr">
+  <div class="wrap terr-grid">
+    <div class="terr-main">
+      <p class="eyebrow" data-reveal>Con las comunidades</p>
+      <h2 id="h-terr" class="h2" data-reveal data-delay="80">Comunidades y <em>territorio</em></h2>
+      <p class="terr-lead" data-reveal data-delay="140">Las comunidades participan en los diagnósticos, diseño, planeación, ejecución y evaluación de los proyectos.</p>
+      <ol class="ciclo" data-reveal data-delay="200" aria-label="Etapas en las que participan las comunidades">
+        <li>Diagnóstico</li>
+        <li>Diseño</li>
+        <li>Planeación</li>
+        <li>Ejecución</li>
+        <li>Evaluación</li>
+      </ol>
+    </div>
+    <div class="terr-side">
+      <blockquote class="terr-quote" data-reveal data-delay="120">«Trabajamos con las comunidades, fortaleciendo su participación y capacidad de decisión durante todo el ciclo de los proyectos.»</blockquote>
+      <p class="terr-sub" data-reveal data-delay="180">La experiencia institucional incluye comunidades de:</p>
+      <ul class="muni" data-reveal data-delay="240">
+        <li>Chamula</li><li>Chenalhó</li><li>Larráinzar</li><li>Mitontic</li><li>Pantelhó</li><li>San Cristóbal de Las Casas</li><li>Teopisca</li><li>Zinacantán</li><li>Ixtapa</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ========== TRANSPARENCIA ==========
+     Cuando el cliente entregue un PDF, cambia el <span class="doc-s"> de su tarjeta por:
+     <a class="doc-dl" href="assets/docs/NOMBRE.pdf" download>Descargar PDF</a> -->
+<section class="transp" id="transparencia" aria-labelledby="h-trans">
+  <div class="wrap">
+    <p class="eyebrow" data-reveal>Transparencia</p>
+    <h2 id="h-trans" class="h2" data-reveal data-delay="80">Transparencia <em>institucional</em></h2>
+    <p class="transp-lead" data-reveal data-delay="140">Publicaremos, cuando corresponda, los documentos que respaldan el trabajo de FRADESO.</p>
+    <ul class="doc-grid">
+      <li class="doc" data-reveal><span class="doc-ic" aria-hidden="true"><svg><use href="#i-doc"/></svg></span><div><p class="doc-t">Acta constitutiva y reformas vigentes</p><span class="doc-s">Próximamente</span></div></li>
+      <li class="doc" data-reveal data-delay="60"><span class="doc-ic" aria-hidden="true"><svg><use href="#i-doc"/></svg></span><div><p class="doc-t">RFC y CLUNI</p><span class="doc-s">Próximamente</span></div></li>
+      <li class="doc" data-reveal data-delay="120"><span class="doc-ic" aria-hidden="true"><svg><use href="#i-doc"/></svg></span><div><p class="doc-t">Currículum institucional</p><span class="doc-s">Próximamente</span></div></li>
+      <li class="doc" data-reveal><span class="doc-ic" aria-hidden="true"><svg><use href="#i-doc"/></svg></span><div><p class="doc-t">Informes anuales de actividades</p><span class="doc-s">Próximamente</span></div></li>
+      <li class="doc" data-reveal data-delay="60"><span class="doc-ic" aria-hidden="true"><svg><use href="#i-doc"/></svg></span><div><p class="doc-t">Estados financieros o informes de ingresos y egresos</p><span class="doc-s">Próximamente</span></div></li>
+      <li class="doc" data-reveal data-delay="120"><span class="doc-ic" aria-hidden="true"><svg><use href="#i-doc"/></svg></span><div><p class="doc-t">Políticas institucionales y código de ética</p><span class="doc-s">Próximamente</span></div></li>
+      <li class="doc" data-reveal><span class="doc-ic" aria-hidden="true"><svg><use href="#i-doc"/></svg></span><div><p class="doc-t">Aviso de privacidad</p><span class="doc-s">Próximamente</span></div></li>
+      <li class="doc" data-reveal data-delay="60"><span class="doc-ic" aria-hidden="true"><svg><use href="#i-doc"/></svg></span><div><p class="doc-t">Informes y resultados de proyectos</p><span class="doc-s">Próximamente</span></div></li>
+      <li class="doc" data-reveal data-delay="120"><span class="doc-ic" aria-hidden="true"><svg><use href="#i-doc"/></svg></span><div><p class="doc-t">Directorio institucional y estructura de gobierno</p><span class="doc-s">Próximamente</span></div></li>
+    </ul>
+    <div class="cta-row transp-cta" data-reveal>
+      <a class="btn btn-green btn-lg" href="#contacto" data-wa="Hola FRADESO, necesito información institucional de la asociación. ¿Me pueden apoyar?" data-wa-link><span>Pedir información institucional</span><svg class="ic"><use href="#i-arrow"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<!-- ========== NOTICIAS E HISTORIAS ==========
+     Módulo actualizable: para sumar una historia, duplica un <article class="story"> y cambia su texto. -->
+<section class="hist" id="historias" aria-labelledby="h-hist">
+  <div class="wrap hist-grid">
+    <div class="hist-head">
+      <p class="eyebrow" data-reveal>Noticias e historias</p>
+      <h2 id="h-hist" class="h2" data-reveal data-delay="80">Historias desde el <em>territorio</em></h2>
+      <p class="hist-note" data-reveal data-delay="140">Aquí compartiremos talleres, entregas, actividades comunitarias, avances de proyectos, campañas, testimonios, convocatorias y resultados.</p>
+    </div>
+    <article class="story" data-reveal data-delay="100" aria-labelledby="h-story1">
+      <div class="story-art" aria-hidden="true"><div class="gstrip gs1"></div></div>
+      <div class="story-body">
+        <span class="story-tag">Historia</span>
+        <h3 id="h-story1">Una alternativa productiva para fortalecer a las comunidades indígenas</h3>
+        <p>FRADESO trabaja junto con comunidades indígenas de Chiapas para impulsar alternativas que contribuyan a mejorar sus condiciones de vida, fortalecer sus capacidades y promover un desarrollo social sostenible.</p>
+        <p>Una de estas experiencias fue la implementación de invernaderos para la producción de forraje verde hidropónico, una tecnología que permite producir alimento para ganado y especies menores de manera eficiente y con un mejor aprovechamiento de los recursos disponibles.</p>
+        <p>A través de capacitación y acompañamiento, las personas participantes adquirieron conocimientos para incorporar nuevas prácticas productivas y fortalecer sus actividades económicas. Después de una etapa inicial de aprendizaje y experimentación, la iniciativa avanzó hacia la producción de forraje, demostrando el potencial de las tecnologías apropiadas cuando se adaptan a las necesidades de las comunidades indígenas.</p>
+        <p>Esta experiencia refleja la manera de trabajar de FRADESO: acompañar procesos comunitarios, fortalecer conocimientos locales y generar alternativas productivas que favorezcan la seguridad alimentaria, el cuidado del medio ambiente y mejores oportunidades para las familias.</p>
+        <blockquote class="story-quote">Fortalecer las capacidades de las comunidades indígenas es sembrar oportunidades para un desarrollo construido desde su propio territorio.</blockquote>
+        <p class="story-sign">FRADESO – Desarrollo social desde las comunidades.</p>
+      </div>
+    </article>
+  </div>
+</section>
+
 <!-- ========== S7 CÓMO SUMARTE ========== -->
 <section class="sumate" id="sumate" aria-labelledby="h-sum">
   <div class="wrap">
@@ -501,6 +712,28 @@
         <a class="btn btn-green" href="#contacto" data-wa="Hola FRADESO, quiero ser aliado. Me gustaría platicar sobre cómo caminar juntos." data-wa-link><span>Quiero ser aliado</span><svg class="ic"><use href="#i-arrow"/></svg></a>
       </article>
     </div>
+  </div>
+</section>
+
+<!-- ========== PARTICIPA Y ALIANZAS ========== -->
+<section class="alianzas" id="alianzas" aria-labelledby="h-ali">
+  <div class="mf-ribbons" aria-hidden="true">
+    <svg class="mfr mfr-a" viewBox="0 0 800 300" preserveAspectRatio="none"><path d="M0 220C200 20 520 300 800 60C560 200 220 120 0 260Z" fill="url(#gVerde)"/></svg>
+    <svg class="mfr mfr-b" viewBox="0 0 800 300" preserveAspectRatio="none"><path d="M800 240C560 40 280 300 0 80C260 180 560 100 800 280Z" fill="url(#gRojo)"/></svg>
+  </div>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="wrap ali-in">
+    <p class="eyebrow light" data-reveal>Participa y alianzas</p>
+    <h2 id="h-ali" class="h2 ali-h" data-reveal data-delay="80">Sumemos esfuerzos para <em>fortalecer</em> comunidades, derechos y oportunidades sostenibles.</h2>
+    <p class="ali-lead" data-reveal data-delay="140">Una invitación abierta a fundaciones, empresas, universidades, organizaciones, cooperación internacional, personas voluntarias y donantes.</p>
+    <ul class="ali-grid">
+      <li data-reveal><a class="ali-card" href="#contacto" data-wa="Hola FRADESO, quiero hacer una alianza con ustedes. ¿Cómo podemos empezar?" data-wa-link><span class="ali-n" aria-hidden="true">01</span><span class="ali-t">Haz una alianza</span><svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
+      <li data-reveal data-delay="70"><a class="ali-card" href="#contacto" data-wa="Hola FRADESO, quiero apoyar un proyecto. ¿Cuáles necesitan apoyo?" data-wa-link><span class="ali-n" aria-hidden="true">02</span><span class="ali-t">Apoya un proyecto</span><svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
+      <li data-reveal data-delay="140"><a class="ali-card" href="#contacto" data-wa="Hola FRADESO, me interesa ser voluntaria o voluntario. ¿Cómo puedo participar?" data-wa-link><span class="ali-n" aria-hidden="true">03</span><span class="ali-t">Voluntariado</span><svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
+      <li data-reveal><a class="ali-card" href="#contacto" data-wa="Hola FRADESO, quiero hacer una donación. ¿Cómo puedo hacerlo?" data-wa-link><span class="ali-n" aria-hidden="true">04</span><span class="ali-t">Donaciones</span><svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
+      <li data-reveal data-delay="70"><a class="ali-card" href="#contacto" data-wa="Hola FRADESO, me interesa la cooperación técnica. ¿Podemos platicar?" data-wa-link><span class="ali-n" aria-hidden="true">05</span><span class="ali-t">Cooperación técnica</span><svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
+      <li data-reveal data-delay="140"><a class="ali-card" href="#contacto"><span class="ali-n" aria-hidden="true">06</span><span class="ali-t">Contacto institucional</span><svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
+    </ul>
   </div>
 </section>
 
@@ -554,7 +787,7 @@
       </div>
       <div class="acc-item" data-reveal data-delay="240">
         <h3><button class="acc-btn" id="q5" aria-expanded="false" aria-controls="a5"><span>¿Cuál es su lema?</span><i aria-hidden="true"></i></button></h3>
-        <div class="acc-panel" id="a5" role="region" aria-labelledby="q5"><div><p>«La paz es el camino, el respeto es la base.»</p></div></div>
+        <div class="acc-panel" id="a5" role="region" aria-labelledby="q5"><div><p>«La paz es el camino, el respeto es la base.» Y también: «La unión hace la fuerza, la fraternidad hace el cambio.»</p></div></div>
       </div>
     </div>
   </div>
@@ -575,7 +808,7 @@
     <p class="fin-sub" data-reveal data-delay="100">Cada aportación, cada mensaje y cada par de manos cuenta.</p>
     <div class="cta-row center" data-reveal data-delay="200">
       <a class="btn btn-amber btn-xl magnet ripple" href="#contacto" data-wa="Hola FRADESO, quiero caminar con ustedes. ¿Cómo puedo sumarme?" data-wa-link><span>Sí, quiero caminar con FRADESO</span><svg class="ic"><use href="#i-arrow"/></svg></a>
-      <a class="btn btn-ghost-light btn-lg" href="tel:+529676740148"><svg class="ic"><use href="#i-phone"/></svg><span>Prefiero llamar</span></a>
+      <a class="btn btn-ghost-light btn-lg" href="tel:+525565300465"><svg class="ic"><use href="#i-phone"/></svg><span>Prefiero llamar</span></a>
     </div>
   </div>
 </section>
@@ -587,9 +820,12 @@
       <p class="eyebrow" data-reveal>Contacto</p>
       <h2 id="h-con" class="h2" data-reveal data-delay="80">Escríbenos, <em>te leemos</em></h2>
       <ul class="con-list" data-reveal data-delay="160">
-        <li><svg class="ic"><use href="#i-phone"/></svg><div><b>Teléfono</b><a href="tel:+529676740148">9676740148</a></div></li>
-        <li><svg class="ic"><use href="#i-mail"/></svg><div><b>Correo</b><a href="mailto:fradesac@yahoo.com.mx">fradesac@yahoo.com.mx</a></div></li>
-        <li><svg class="ic"><use href="#i-pin"/></svg><div><b>Domicilio fiscal</b><span>Av. Hacienda 8, Col. 14 de Septiembre, C.P. 29210, San Cristóbal de Las Casas, Chiapas</span></div></li>
+        <li><svg class="ic"><use href="#i-phone"/></svg><div><b>Teléfono principal</b><a href="tel:+525565300465">55 6530 0465</a></div></li>
+        <li><svg class="ic"><use href="#i-mail"/></svg><div><b>Correo general</b><a href="mailto:fradeso.ac@gmail.com">fradeso.ac@gmail.com</a></div></li>
+        <li><svg class="ic"><use href="#i-mail"/></svg><div><b>Correo Chiapas</b><a href="mailto:chiapas@fradeso.org">chiapas@fradeso.org</a></div></li>
+        <li><svg class="ic"><use href="#i-web"/></svg><div><b>Página web</b><span>www.fradeso.org</span></div></li>
+        <li><svg class="ic"><use href="#i-pin"/></svg><div><b>Presencia operativa</b><span>Chiapas y Tabasco, México</span></div></li>
+        <li><svg class="ic"><use href="#i-pin"/></svg><div><b>Domicilio fiscal · San Cristóbal</b><span>Av. Hacienda 8, Col. 14 de Septiembre, C.P. 29210, San Cristóbal de Las Casas, Chiapas</span><a href="tel:+529676740148">9676740148</a><a href="mailto:fradesac@yahoo.com.mx">fradesac@yahoo.com.mx</a></div></li>
         <li><svg class="ic"><use href="#i-fb"/></svg><div><b>Redes</b><a href="https://www.facebook.com/Fradeso.AC" target="_blank" rel="noopener">Facebook · Fradeso.AC</a></div></li>
       </ul>
     </div>
@@ -631,10 +867,11 @@
     <div class="foot-brand">
       <img src="assets/logo.png" alt="FRADESO — Fraternidad para el Desarrollo Social" width="104" height="56" loading="lazy" decoding="async">
       <p>La paz es el camino, el respeto es la base.</p>
+      <p class="foot-frase">La unión hace la fuerza, la fraternidad hace el cambio.</p>
     </div>
     <nav class="foot-col" aria-label="Navegación del pie">
       <h3>Navegación</h3>
-      <a href="#nosotros">Nosotros</a><a href="#programas">Programas</a><a href="#presencia">Presencia</a><a href="#sumate">Cómo sumarte</a><a href="#preguntas">Preguntas</a><a href="#contacto">Contacto</a>
+      <a href="#nosotros">Nosotros</a><a href="#programas">Programas</a><a href="#proyectos">Proyectos</a><a href="#presencia">Presencia</a><a href="#transparencia">Transparencia</a><a href="#historias">Historias</a><a href="#sumate">Cómo sumarte</a><a href="#alianzas">Alianzas</a><a href="#preguntas">Preguntas</a><a href="#contacto">Contacto</a>
     </nav>
     <div class="foot-col">
       <h3>Sedes</h3>
