@@ -736,6 +736,79 @@ const WHATSAPP_NUMERO = "529676740148";
     });
   }
 
+  /* ---------------- Galería: ver todas + visor de fotos ---------------- */
+  const galGrid = $('#galGrid');
+  const galMore = $('#galMore');
+  if (galGrid && galMore) {
+    const galLbl = $('span', galMore);
+    const galTotal = galGrid.children.length;
+    galMore.addEventListener('click', () => {
+      const open = !galGrid.classList.contains('is-open');
+      galGrid.classList.toggle('is-open', open);
+      galMore.setAttribute('aria-expanded', String(open));
+      if (galLbl) galLbl.textContent = open ? 'Ver menos fotos' : 'Ver las ' + galTotal + ' fotos';
+      if (!open) { const sec = $('#galeria'); if (sec) sec.scrollIntoView({ block: 'start', behavior: RM ? 'auto' : 'smooth' }); }
+    });
+  }
+  const lb = $('#lb');
+  const galItems = $$('.gal-it');
+  if (lb && galItems.length && typeof lb.showModal === 'function') {
+    const lbFig = $('.lb-fig', lb);
+    const lbCap = $('#lbCap');
+    const lbCount = $('#lbCount');
+    const lbImg = new Image();
+    lbImg.className = 'lb-img';
+    lbImg.decoding = 'async';
+    lbFig.prepend(lbImg);
+    lbImg.addEventListener('load', () => lbImg.classList.add('is-in'));
+    let lbIdx = 0;
+    let lbOpener = null;
+    const lbSrc = (i) => galItems[(i + galItems.length) % galItems.length].getAttribute('href');
+    const lbShow = (i) => {
+      lbIdx = (i + galItems.length) % galItems.length;
+      const a = galItems[lbIdx];
+      const thumb = $('img', a);
+      const src = a.getAttribute('href');
+      if (lbImg.getAttribute('src') !== src) { lbImg.classList.remove('is-in'); lbImg.src = src; }
+      else if (lbImg.complete) lbImg.classList.add('is-in');
+      lbImg.alt = thumb ? thumb.alt : '';
+      lbCap.textContent = a.dataset.cap || lbImg.alt;
+      lbCount.textContent = (lbIdx + 1) + ' / ' + galItems.length;
+      [lbIdx + 1, lbIdx - 1].forEach((j) => { const pre = new Image(); pre.src = lbSrc(j); });
+    };
+    galItems.forEach((a, i) => a.addEventListener('click', (e) => {
+      if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0) return;
+      e.preventDefault();
+      lbOpener = a;
+      lbShow(i);
+      root.classList.add('lb-open');
+      lb.showModal();
+    }));
+    lb.addEventListener('close', () => {
+      root.classList.remove('lb-open');
+      if (lbOpener) lbOpener.focus({ preventScroll: true });
+    });
+    lb.addEventListener('click', (e) => {
+      const b = e.target.closest('[data-lb]');
+      if (b) {
+        if (b.dataset.lb === 'close') lb.close();
+        else lbShow(lbIdx + (b.dataset.lb === 'next' ? 1 : -1));
+      } else if (e.target === lb || e.target === lbFig) lb.close();
+    });
+    lb.addEventListener('keydown', (e) => {
+      if (e.key === 'ArrowRight') { e.preventDefault(); lbShow(lbIdx + 1); }
+      else if (e.key === 'ArrowLeft') { e.preventDefault(); lbShow(lbIdx - 1); }
+    });
+    let lbX = null;
+    lb.addEventListener('touchstart', (e) => { lbX = e.touches.length === 1 ? e.touches[0].clientX : null; }, { passive: true });
+    lb.addEventListener('touchend', (e) => {
+      if (lbX === null) return;
+      const dx = e.changedTouches[0].clientX - lbX;
+      lbX = null;
+      if (Math.abs(dx) > 50) lbShow(lbIdx + (dx < 0 ? 1 : -1));
+    }, { passive: true });
+  }
+
   /* ---------------- Formulario → WhatsApp ---------------- */
   const form = $('#form');
   if (form) {
