@@ -12,3 +12,6 @@ Thumbs.db
 *.docx
 whatsapp-image-*.jpg
 Viajes Gallardía - archivos/
+
+# Originales de fotos nuevas del cliente (no se publican)
+nuevas/

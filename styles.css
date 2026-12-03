@@ -761,6 +761,14 @@ html:not(.js-ok) .proy-more{display:none}
 .story-quote{font-family:var(--f-ital);font-style:italic;font-weight:500;font-size:clamp(1.25rem,2.3vw,1.6rem);line-height:1.35;color:var(--verde-700);border-left:4px solid var(--ambar);padding-left:1.1rem;max-width:40ch}
 .story-body .story-sign{font-family:var(--f-tit);font-weight:700;color:var(--tinta)}
 
+/* ---------- Fotos en los programas 2 a 5 (cliente, 2 dic 2026) ---------- */
+.pv-greca{align-content:stretch;grid-template-rows:minmax(0,1fr)}
+.ph{position:relative;z-index:2;width:247px;height:185px;max-width:92%;border-radius:20px;overflow:clip;border:4px solid #fff;box-shadow:0 24px 50px -24px rgba(6,43,26,.5);background:var(--menta)}
+.ph img{width:100%;height:100%;object-fit:cover;transform:scale(1.12) translate3d(var(--px,0px),var(--py,0px),0)}
+.pv-duo .ph{position:absolute;width:179px;height:134px;max-width:none}
+.pv-duo .ph-a{left:max(5%,calc(50% - 142px));top:8%}
+.pv-duo .ph-b{right:max(5%,calc(50% - 142px));bottom:8%;z-index:3}
+
 /* ---------- Galería + visor ---------- */
 .gal{position:relative;background:var(--bosque);color:#fff;padding:6rem 0;overflow:clip}
 .gal-in{position:relative;z-index:2}
@@ -847,6 +855,10 @@ html.lb-open{overflow:hidden}
   .lb-prev{left:1.5rem}
   .lb-next{right:1.5rem}
   .lb-close{top:1.5rem;right:1.5rem}
+  .ph{width:min(92%,440px);height:auto;aspect-ratio:4/3;max-width:none}
+  .pv-duo .ph{width:74%;height:auto}
+  .pv-duo .ph-a{left:5%;top:5%}
+  .pv-duo .ph-b{right:5%;bottom:5%}
   .port-cols{grid-template-columns:1fr 1fr;gap:1.6rem}
 }
 @media (min-width:1100px){

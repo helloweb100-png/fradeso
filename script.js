@@ -277,8 +277,7 @@ const WHATSAPP_NUMERO = "529676740148";
         if (d < bd) { bd = d; best = i; }
         pn.style.setProperty('--sc', (1 - clamp(d / (vw * 0.6)) * 0.06).toFixed(3));
         pn.style.setProperty('--op', (1 - clamp(d / (vw * 0.7)) * 0.4).toFixed(3));
-        const arch = $('.arch img', pn);
-        if (arch) arch.style.setProperty('--px', ((c - vw / 2) / vw * -34).toFixed(1) + 'px');
+        $$('.arch img, .ph img', pn).forEach((im) => im.style.setProperty('--px', ((c - vw / 2) / vw * -34).toFixed(1) + 'px'));
       });
       panels[best].classList.add('is-active');
       if (best !== progIdx) {
@@ -290,8 +289,7 @@ const WHATSAPP_NUMERO = "529676740148";
       panels.forEach((pn, i) => {
         const b = pn.getBoundingClientRect();
         if (b.top < vh * 0.78 && b.bottom > 0) pn.classList.add('is-active');
-        const arch = $('.arch img', pn);
-        if (arch) arch.style.setProperty('--py', (((b.top + b.height / 2) - vh / 2) / vh * -26).toFixed(1) + 'px');
+        $$('.arch img, .ph img', pn).forEach((im) => im.style.setProperty('--py', (((b.top + b.height / 2) - vh / 2) / vh * -26).toFixed(1) + 'px'));
         if (vw < 900 && !RM) {
           const next = panels[i + 1];
           if (next) {
