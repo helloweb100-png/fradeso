@@ -733,6 +733,9 @@ html:not(.js-ok) .proy-more{display:none}
 .muni{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.9rem}
 .muni li{display:inline-flex;align-items:center;gap:.5rem;padding:.45rem .95rem;border-radius:999px;background:var(--blanco);border:var(--borde);font-family:var(--f-tit);font-weight:700;font-size:.9rem}
 .muni li::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--rojo);flex:none}
+.muni-st{margin-top:1.1rem;font-family:var(--f-tit);font-size:.74rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--verde-700)}
+.muni-st+.muni{margin-top:.55rem}
+.muni+.muni-st{margin-top:1.4rem}
 
 /* ---------- Transparencia ---------- */
 .transp{background:var(--papel);padding:6rem 0}
